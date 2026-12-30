@@ -1,1 +1,6 @@
 .env
+__pycache__/
+.venv/
+.vscode/
+history.json
+history.broken.json
